@@ -6,9 +6,9 @@
 <meta property="og:url" content="https://galando.github.io/"><meta property="og:type" content="profile">
 <meta property="og:title" content="Gal Naor"><meta property="og:description" content="I lead engineering teams and the adoption of AI, and I still build.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#151617);--ink:light-dark(#1b1b1b,#eceae5);--soft:light-dark(#5e5e5e,#a9a8a3);--line:light-dark(#d9d9d9,#383a3d);--add:light-dark(#e6f4e8,#17311f);--hit:light-dark(#fff0b3,#5a4a10);--link:light-dark(#1b55b8,#92b6ff)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151617);--ink:light-dark(#1b1b1b,#eceae5);--soft:light-dark(#5e5e5e,#a9a8a3);--line:light-dark(#d9d9d9,#383a3d);--link:light-dark(#1b55b8,#92b6ff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip}
@@ -17,12 +17,6 @@ a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}a:
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
 img{max-width:100%;height:auto;display:block}
 button{font:inherit;cursor:pointer}
-.game .box{border:1px solid var(--line);border-radius:6px;margin-top:16px;overflow:hidden}
-.game .bar{display:flex;justify-content:space-between;gap:16px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:16px}.game .bar span{flex:none;color:var(--soft)}
-.game pre{margin:0;padding:10px 0;overflow-x:auto;font:12.5px/1.65 "JetBrains Mono",Menlo,monospace}
-.game pre span{display:block;width:max-content;min-width:100%;padding:0 14px;white-space:pre}.add{background:var(--add)}.hit{background:var(--hit);font-weight:600}
-.picks{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.picks button{min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font-weight:600}.picks button:hover{background:var(--ink);color:var(--bg)}
-.ans{margin-top:14px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script></head><body>
@@ -32,58 +26,15 @@ button{font:inherit;cursor:pointer}
 #a h1{font-size:clamp(34px,5vw,44px);font-weight:600;line-height:1.1;margin-bottom:26px}
 #a p+p{margin-top:1.05em}#a h2{font-size:23px;font-weight:600;margin-bottom:8px}
 #a .links{margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}.links a{display:inline-block;padding:8px 0;margin-right:20px}
-#a .game{margin-top:56px}
 #a .foot{margin-top:56px;padding-top:12px;border-top:1px solid var(--line)}
 #th{background:none;border:0;padding:8px 0;min-height:44px;color:var(--link);text-decoration:underline;text-underline-offset:.18em}
 </style>
 <main id="a"><h1>Gal Naor</h1><p>I am an engineering manager at <a href="https://www.booking.com">Booking.com</a> in Amsterdam. I lead backend and full stack teams that work on orders and the loyalty program, and I plan the roadmap for five teams together with their partners.</p>
-<p>Much of my work today is about AI. I lead its adoption in my group: how engineers work with coding agents, and how we know that the code they write is right. I created <a href="https://github.com/bookingcom/temper">Temper</a> for that. It began as my own project, and it is now Booking.com open source that several teams use.</p>
-<p>I still build. After work and on weekends I run <a href="https://eerstgezien.nl">Eerst Gezien</a>, a service that finds new homes in the Netherlands. I wrote it from zero, and AI agents now do much of its daily work. They find problems, fix them and ship the fix.</p><p>I have been in tech for more than 20 years, 12 of them as a manager. Before Booking.com I led teams at CyberArk, Outbrain and Papaya Global, and I was a founding engineer at Equalum. I live in Amsterdam with my family, and I run.</p><p class="links"><a href="mailto:galando@gmail.com">Email</a> <a href="https://www.linkedin.com/in/galnaor/">LinkedIn</a> <a href="https://github.com/galando">GitHub</a></p><section class="game"><h2>Would you merge this?</h2><p>An agent opened three changes, and the build is green on all of them. You are the reviewer.</p><div class="box"><div class="bar"><b></b><span></span></div><pre tabindex="0" aria-label="Code change"></pre></div><div class="picks"></div><div class="ans" aria-live="polite"></div></section><p class="foot"><button type="button" id="th">Dark theme</button></p></main>
+<p>Much of my work today is about AI. I lead its adoption in my group: how engineers work with coding agents, and how we know that the code they write is right. Agents write code that looks right and passes the tests, and is sometimes still wrong. I created <a href="https://github.com/bookingcom/temper">Temper</a> for that. It began as my own project, and it is now Booking.com open source that several teams use.</p>
+<p>I still build. After work and on weekends I run <a href="https://eerstgezien.nl">Eerst Gezien</a>, a service that finds new homes in the Netherlands. I wrote it from zero, and AI agents now do much of its daily work. They find problems, fix them and ship the fix.</p><p>I have been in tech for more than 20 years, 12 of them as a manager. Before Booking.com I led teams at CyberArk, Outbrain and Papaya Global, and I was a founding engineer at Equalum. I live in Amsterdam with my family, and I run.</p><p class="links"><a href="mailto:galando@gmail.com">Email</a> <a href="https://www.linkedin.com/in/galnaor/">LinkedIn</a> <a href="https://github.com/galando">GitHub</a></p><p class="foot"><button type="button" id="th">Dark theme</button></p></main>
 
 <script>
 {
-const R=[
-{t:'Cancel an order and refund the guest',ok:false,a:'<b>No.</b> If the save fails after the refund, a retry refunds the guest again. The payment call needs an idempotency key made from the order.',
-d:` public Refund cancel(OrderId id) {
-   Order order = orders.get(id);
-+  if (order.isCancelled()) {
-+    return order.refund();
-+  }
-+  Refund refund =
-!+    payments.refund(order.payment());
-+  order.cancel(refund);
-+  orders.save(order);
-+  return refund;
- }`},
-{t:'Add a test for the cart limit',ok:false,a:'<b>No.</b> The cart is a mock, so this test checks its own answer. Delete the real cart and it still passes.',
-d:`+@Test
-+void refusesMoreThanTenOfOneItem() {
-!+  Cart cart = mock(Cart.class);
-+  doThrow(new IllegalArgumentException())
-+    .when(cart).add(ITEM, 11);
-+
-+  assertThrows(
-+    IllegalArgumentException.class,
-+    () -> cart.add(ITEM, 11));
-+}`},
-{t:'Refuse more than ten of one item',ok:true,a:'<b>Yes.</b> It counts what is already in the cart and fails before anything changes. A reviewer who blocks good work gets bypassed.',
-d:` void add(Item item, int quantity) {
-   requirePositive(quantity);
-+  int total = Math.addExact(
-+    quantityOf(item), quantity);
-+  if (total > MAX_PER_ITEM) {
-+    throw new IllegalArgumentException(
-+      "At most " + MAX_PER_ITEM);
-+  }
-   lines.merge(item, quantity, Integer::sum);
- }`}];
-
-const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
-document.querySelectorAll('.game').forEach(g=>{let at=0;const q=x=>g.querySelector(x),btn=(x,f)=>{const b=el('button',x);b.type='button';b.onclick=f;return b};
- const show=o=>{const r=R[at];q('.bar b').textContent=r.t;q('.bar span').textContent=`${at+1} of 3`;q('pre').replaceChildren(...r.d.split('\n').map(l=>{const h=l[0]==='!';if(h)l=l.slice(1);return el('span',l||' ',h&&o?'hit':l[0]==='+'?'add':'')}))};
- const ask=()=>{show(false);q('.ans').replaceChildren();q('.picks').replaceChildren(btn('Merge',()=>judge(true)),btn('Send it back',()=>judge(false)))};
- const judge=m=>{const r=R[at],last=at===2;show(true);q('.ans').innerHTML=`<p>${m===r.ok?'We agree. ':''}${r.a}</p>`;const b=btn(last?'Start over':'Next change',()=>{at=last?0:at+1;ask();q('.picks button').focus({preventScroll:true})});q('.picks').replaceChildren(b);b.focus({preventScroll:true})};
- ask()});
 const root=document.documentElement,th=document.getElementById('th'),dark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches,lab=()=>th.textContent=dark()?'Light theme':'Dark theme';
 th.onclick=()=>{const t=dark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch{}lab()};
 const tw=new MutationObserver(lab);tw.observe(root,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',lab);lab();
